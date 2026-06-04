@@ -1,0 +1,4 @@
+"id","entry_date","mood","mood_score","sleep_hours","energy","notes","created_at"
+1,"2025-11-05","Happy",4,7.5,8,"Felt good","2025-11-05T04:55:53.217575"
+2,"2025-11-04","Neutral",3,6.5,6,"A bit tired","2025-11-05T04:55:53.217581"
+3,"2025-11-03","Sad",2,5.0,4,"Had a rough night","2025-11-05T04:55:53.217583"
